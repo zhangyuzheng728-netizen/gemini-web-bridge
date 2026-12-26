@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+chrome_profile/
+outputs/
+logs/
+.bridge.circuit*
+.bridge.lock*
+.env
+.env.*
+*.log

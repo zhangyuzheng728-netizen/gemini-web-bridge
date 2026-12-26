@@ -1,0 +1,53 @@
+"""Gemini Web Bridge package."""
+
+from .models import (
+    BridgeConfig,
+    BridgeMode,
+    BridgeStatus,
+    DEFAULT_CDP_URL,
+    DEFAULT_GEMINI_URL,
+    DEFAULT_OUTPUTS_DIR,
+    DEFAULT_SELECTORS_PATH,
+    DispatchResult,
+    HealthResult,
+    Mode,
+    STATUS_DRY_RUN,
+    STATUS_ERROR,
+    STATUS_NEED_HUMAN_BROWSER,
+    STATUS_OK,
+    STATUS_TIMEOUT,
+    Status,
+    VALID_MODES,
+    VALID_STATUSES,
+)
+from .selectors import (
+    DEFAULT_SELECTORS,
+    SelectorConfigError,
+    SelectorStore,
+    find_first_visible,
+)
+
+__all__ = [
+    "BridgeConfig",
+    "BridgeMode",
+    "BridgeStatus",
+    "DEFAULT_CDP_URL",
+    "DEFAULT_GEMINI_URL",
+    "DEFAULT_OUTPUTS_DIR",
+    "DEFAULT_SELECTORS",
+    "DEFAULT_SELECTORS_PATH",
+    "DispatchResult",
+    "HealthResult",
+    "Mode",
+    "STATUS_DRY_RUN",
+    "STATUS_ERROR",
+    "STATUS_NEED_HUMAN_BROWSER",
+    "STATUS_OK",
+    "STATUS_TIMEOUT",
+    "SelectorConfigError",
+    "SelectorStore",
+    "Status",
+    "VALID_MODES",
+    "VALID_STATUSES",
+    "find_first_visible",
+]

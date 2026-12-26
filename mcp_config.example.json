@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "gemini-web-bridge": {
+      "command": "<REPO_ROOT>\\.venv\\Scripts\\python.exe",
+      "args": [
+        "<REPO_ROOT>\\gemini_web_bridge\\mcp_server.py"
+      ],
+      "env": {
+        "PYTHONPATH": "<REPO_ROOT>"
+      }
+    }
+  }
+}
